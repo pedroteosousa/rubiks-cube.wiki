@@ -72,6 +72,8 @@ A bit of information is lost while doing this, so the hash function can only be 
 ### Piece codes
 These are the codes used in both `hash` and `isSolved` functions.
 
+Note that the pieces all have the default cube orientation as reference, so, for example, if you rotate the cube with `y` and want to reference the 'new' `UBL` piece, you need the code for the `UFL` piece, which is the piece that moved to that position.
+
 Corners:
 
 | UBL | UBR | UFR | UFL | DFL | DFR | DBR | DBL |
