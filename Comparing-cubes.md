@@ -15,7 +15,7 @@ var cube2 = Cube.scramble("D")
 
 console.log(cube1.hash() == cube2.hash()) // false
 ```
-Even tough after a rotation these cubes are the same, the hash function does take that rotation into consideration when comparing the cubes. For comparing if the cubes are the same without taking orientation into account, you can either use the `orient` function (shown [here]()) and then use `hash`, or use the `isSolved` function, shown next.
+Even tough after a rotation these cubes are the same, the hash function does take that rotation into consideration when comparing the cubes. For comparing if the cubes are the same without taking orientation into account, you can either use the `orient` function (shown [here](https://github.com/pedroteosousa/rubiks-cube/wiki/Applying-Moves#orient-function)) and then use `hash`, or use the `isSolved` function, shown next.
 
 ## isSolved function
 
