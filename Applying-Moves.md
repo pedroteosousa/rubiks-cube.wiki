@@ -27,3 +27,10 @@ var cube = Cube.identity()
 cube.multiply(Yperm)
 ```
 This is the same as applying the Y perm directly to `cube`, but it is much faster
+
+### Orient function
+The orient function rotates the cube to put it in the original orientation, for example
+```js
+var cube = Cube.scramble("Uw").orient()
+```
+This is the same as doing `D`
