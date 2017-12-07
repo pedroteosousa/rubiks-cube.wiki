@@ -25,7 +25,7 @@ var cube = Cube.random()
 ```js
 var cube = Cube.scramble("M u2 M' y M2 U2 R2 U2 R2 U2")
 ```
-Learn more information about the allowed scrambles [here]()
+Learn more information about the allowed scrambles [here](https://github.com/pedroteosousa/rubiks-cube/wiki/Applying-Moves#allowed-moves)
 
 ## Creating a cube from the `hash` function
 ```js
