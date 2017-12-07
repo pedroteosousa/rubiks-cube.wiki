@@ -1,0 +1,29 @@
+## Allowed Moves
+The package currently allows `U`, `Uw`, `u`, `D`, `Dw`, `d`, `F`, `Fw`, `f`, `B`, `Bw`, `b`, `R`, `Rw`, `r`, `L`, `Lw`, `l`, `M`, `E`, `S`, `x`, `y`, `z` and all corresponding `2` and `'` moves
+
+### Commutators and Conjugates
+There is also support for the standard commutators and conjugates notation:
+- For commutators, we have: `[A:B] = A B A' B'`
+- For conjugates, we have: `[A,B] = A B A'`
+
+Where `A` and `B` can be either single moves or sequences of moves
+
+## Making moves to a cube
+
+### Scramble function
+The simplest way to apply a scramble to a cube is using the scramble function, which can be used as both a class function (as shown [here](https://github.com/pedroteosousa/rubiks-cube/wiki/Constructors#creating-a-cube-from-a-scramble)) or as a member function, for example:
+
+```js
+var cube = Cube.identity()
+cube.scramble("[R , [L D' L' : U']]") // = R L D' L' U' L D L' U R'
+```
+
+### Multiply function
+The multiply function is a faster option when you want to apply a long algorithm relatively frequently
+```js
+var Yperm = Cube.scramble("F R U' R' U' R U R' F' R U R' U' R' F R F'")
+var cube = Cube.identity()
+
+cube.multiply(Yperm)
+```
+This is the same as applying the Y perm directly to `cube`, but it is much faster
