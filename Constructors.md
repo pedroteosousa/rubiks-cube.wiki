@@ -32,4 +32,4 @@ Learn more information about the allowed scrambles [here](https://github.com/ped
 var hash = new Cube (cube.hash())
 ```
 
-Learn more information about the hash function [here]()
+Learn more information about the hash function [here](https://github.com/pedroteosousa/rubiks-cube/wiki/Comparing-cubes#hash-function)
