@@ -30,8 +30,7 @@ This is the same as applying the Y perm directly to `cube`, but it is much faste
 
 The multiply function also can take a second argument, which is the number of times it should multiply the cubes. It uses fast exponentiation for that, so you can do some nifty stuff, like:
 ```js
-var cube = Cube.identity()
-cube.multiply(Cube.scramble("F R U' R' U' R U R' F' R U R' U' R' F R F'"), Number.MAX_SAFE_INTEGER)
+cube.multiply(Yperm, Number.MAX_SAFE_INTEGER)
 ```
 This is the same as as doing the Y perm `9007199254740991` times, and runs in less than half a second.
 
