@@ -40,3 +40,21 @@ The orient function rotates the cube to put it in the original orientation, for 
 var cube = Cube.scramble("Uw").orient()
 ```
 This is the same as doing `D`
+
+### Inverse function
+The inverse function generates the inverse of a cube, that is, the cube that when multiplied by it, gives the identity.
+```js
+var cube = Cube.random()
+var inverse = cube.inverse()
+
+cube.multiply(inverse)
+
+console.log(cube.isSolved()) // true
+```
+Learn more about the `isSolved` function [here](https://github.com/pedroteosousa/rubiks-cube/wiki/Comparing-cubes#issolved-function)
+
+The inverse function can also be used to get the inverse of a scramble. In this situation, it is used as a static function.
+```js
+var scramble = "R M' x Lw2"
+var inverse = Cube.inverse(scramble) // Lw2 x' M R'
+```
