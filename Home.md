@@ -5,6 +5,8 @@ You can install this package with
 
 `npm install rubiks-cube`
 
+Note that this package requires **Node.js v8** or greater to run as intended
+
 # Usage
 
 Add the package to the files where you will use the package with
