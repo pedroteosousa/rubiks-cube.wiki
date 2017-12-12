@@ -3,8 +3,8 @@ The package currently allows `U`, `Uw`, `u`, `D`, `Dw`, `d`, `F`, `Fw`, `f`, `B`
 
 ### Commutators and Conjugates
 There is also support for the standard commutators and conjugates notation:
-- For commutators, we have: `[A:B] = A B A' B'`
-- For conjugates, we have: `[A,B] = A B A'`
+- For commutators, we have: `[A,B] = A B A' B'`
+- For conjugates, we have: `[A:B] = A B A'`
 
 Where `A` and `B` can be either single moves or sequences of moves
 
@@ -15,7 +15,7 @@ The simplest way to apply a scramble to a cube is using the scramble function, w
 
 ```js
 var cube = Cube.identity()
-cube.scramble("[R , [L D' L' : U']]") // = R L D' L' U' L D L' U R'
+cube.scramble("[R : [L D' L' , U']]") // = R L D' L' U' L D L' U R'
 ```
 
 ### Multiply function
