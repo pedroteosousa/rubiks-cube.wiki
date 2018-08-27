@@ -1,5 +1,8 @@
 ## Allowed Moves
-The package currently allows `U`, `Uw`, `u`, `D`, `Dw`, `d`, `F`, `Fw`, `f`, `B`, `Bw`, `b`, `R`, `Rw`, `r`, `L`, `Lw`, `l`, `M`, `E`, `S`, `x`, `y`, `z` and all corresponding `2` and `'` moves
+The package currently allows `U`, `Uw`, `u`, `D`, `Dw`, `d`, `F`, `Fw`, `f`, `B`, `Bw`, `b`, `R`, `Rw`, `r`, `L`, `Lw`, `l`, `M`, `E`, `S`, `x`, `y`, `z` and all corresponding prime moves using `'` after. You can also use numbers to indicate the number of times this move (or sequence of moves) should be done, like `U2` or `(M' u)5`
+.
+
+Note that you can also use `'` with sequences of moves, like `(u B)'` and even mix both `'` and numbers to get stuff like `U2'3'''5'` (don't know why you would do that, but you can).
 
 ### Commutators and Conjugates
 There is also support for the standard commutators and conjugates notation:
@@ -53,8 +56,8 @@ console.log(cube.isSolved()) // true
 ```
 Learn more about the `isSolved` function [here](https://github.com/pedroteosousa/rubiks-cube/wiki/Comparing-cubes#issolved-function)
 
-The inverse function can also be used to get the inverse of a scramble. In this situation, it is used as a static function.
+The inverse function inside the `Scramble` class can also be used to get the inverse of a scramble.
 ```js
 var scramble = "R M' x Lw2"
-var inverse = Cube.inverse(scramble) // Lw2 x' M R'
+var inverse = Cube.Scramble.inverse(scramble) // Lw2' x' M R'
 ```
